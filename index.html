@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Redirecting...</title>
+<script>
+fetch("https://ipapi.co/json/")
+.then(res => res.json())
+.then(data => {
+ if(data.country === "IN"){
+   window.location.href="https://www.amazon.in/dp/B0BL2LZC8P?tag=mahyoob21-21";
+ } else {
+   window.location.href="https://www.amazon.com/dp/B0D6C58ZLF?tag=mahyoob21-20";
+ }
+});
+</script>
+</head>
+<body>
+Redirecting to Amazon...
+</body>
+</html>
